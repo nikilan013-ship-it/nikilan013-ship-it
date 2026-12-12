@@ -1,0 +1,34 @@
+name: Work with me
+description: Offer a job or ask for a website, app, automation or hardware project
+title: "Work request: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for getting in touch. **This form is public**, so please leave out phone numbers, addresses, prices and other private details.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What do you need?
+      options:
+        - Website
+        - Mobile app
+        - AI assistant
+        - Automation or script
+        - Sensor hardware
+        - A job or longer collaboration
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Tell me about it
+      description: What should it do, and who will use it?
+    validations:
+      required: true
+  - type: input
+    id: when
+    attributes:
+      label: When do you need it?
+      placeholder: For example, by the end of March

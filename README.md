@@ -1,63 +1,69 @@
-# Hi, I'm Nikilan 👋
+<a href="https://nikilan013-ship-it.github.io/"><img src="assets/banner.png" width="100%" alt="Nikilan. I build the app, the website and the hardware behind it. Open for work."></a>
 
-**Young builder from India. I make AI tools, automations, and IoT projects.**
-
-I like turning ideas into working software: mobile apps, web backends, sensor hardware, and AI assistants that solve everyday problems.
-
-- 🚀 **Currently building:** KADAI AI, AI-powered tools for e-commerce
-- 🧠 **Learning:** how to use AI in e-commerce and automation
-- 🤝 **Open to collaborate on:** web design, developer tools, personal AI agents, automations
-
----
-
-## 🛠 Featured projects
-
-| Project | What it does | Built with |
-|---|---|---|
-| [**Smart Agro**](https://github.com/nikilan013-ship-it/smart-agro) | A smart-farming prototype for Tulsi plants. An ESP8266 sensor node, a Tamil-first Flutter app, a plant-health rules engine, and the *Jarvis* AI assistant with camera-based disease checks. | Flutter · Dart · ESP8266 · C++ · Firebase · Gemini · Python |
-| [**CloudPool**](https://github.com/nikilan013-ship-it/cloudpool) | Joins the free cloud storage accounts you already own into one drive, using rclone. Honest about real limits. | Python · rclone |
-
----
-
-## 💻 Tech I use
-
-**Languages**
-![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
-
-**Frameworks & platforms**
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Astro](https://img.shields.io/badge/Astro-2C2052?style=flat-square&logo=astro&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=flat-square&logo=firebase&logoColor=white)
-![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/Postgres_(Neon)-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-**Hardware & tools**
-![ESP8266](https://img.shields.io/badge/ESP8266-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![PlatformIO](https://img.shields.io/badge/PlatformIO-F5822A?style=flat-square&logo=platformio&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2671E5?style=flat-square&logo=githubactions&logoColor=white)
-
----
-
-## 📊 GitHub stats
-
-<p>
-  <img height="160" src="https://github-readme-stats.shion.dev/api?username=nikilan013-ship-it&show_icons=true&hide_border=true" alt="GitHub stats" />
-  <img height="160" src="https://github-readme-stats.shion.dev/api/top-langs/?username=nikilan013-ship-it&layout=compact&hide_border=true" alt="Top languages" />
+<p align="center">
+  <a href="https://nikilan013-ship-it.github.io/"><img src="https://img.shields.io/badge/See%20my%20portfolio-0e4d34?style=for-the-badge" alt="See my portfolio"></a>
+  <a href="https://github.com/nikilan013-ship-it/nikilan013-ship-it/issues/new?template=work-with-me.yml"><img src="https://img.shields.io/badge/Work%20with%20me-d92f2f?style=for-the-badge" alt="Work with me"></a>
+  <a href="https://buymeacoffee.com/nikilan"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-ffc42e?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee"></a>
 </p>
 
----
+I'm a young developer from India. I build mobile apps, websites, AI assistants and sensor hardware. Right now I'm working on **KADAI AI** and learning how AI can help online shops.
 
-## 📫 Get in touch
+## Open for work
 
-Have an idea, or want to build something together? [Open an issue](https://github.com/nikilan013-ship-it/nikilan013-ship-it/issues) or reach out through GitHub.
+I'm looking for jobs, paid projects and collaborations. I can help with:
 
-If my work helps you, you can support it here:
+- **Websites** with accounts, forms and a database
+- **Mobile apps** with charts, camera and voice
+- **AI assistants** that answer from your own data, in Tamil or English
+- **Automation** for files, backups and repeated work
+- **Sensor hardware** that reads the real world and controls small devices
 
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/nikilan)
+**[Send me a work request](https://github.com/nikilan013-ship-it/nikilan013-ship-it/issues/new?template=work-with-me.yml)** and I'll reply on GitHub.
+
+## Projects
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/nikilan013-ship-it/smart-agro"><img src="assets/smart-agro.png" alt="Smart Agro app screens"></a>
+      <p><b><a href="https://github.com/nikilan013-ship-it/smart-agro">Smart Agro</a></b><br>Watches a tulsi plant, answers questions about it in Tamil or English, and controls its water pump.</p>
+      <p><sub>Flutter, Firebase, Gemini, ESP8266</sub></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://valuecompanies.in"><img src="assets/value-companies.png" alt="Value Companies website"></a>
+      <p><b><a href="https://valuecompanies.in">Value Companies</a></b><br>A live business website for packaging, tax, retail and digital services, with customer accounts.</p>
+      <p><sub>Astro, Cloudflare Workers, Postgres</sub></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/nikilan013-ship-it/cloudpool"><img src="assets/cloudpool.png" alt="CloudPool commands"></a>
+      <p><b><a href="https://github.com/nikilan013-ship-it/cloudpool">CloudPool</a></b><br>Joins the cloud storage accounts you own into one drive and measures the real free space.</p>
+      <p><sub>Python, rclone</sub></p>
+    </td>
+  </tr>
+</table>
+
+## Tools I use
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter">
+  <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white" alt="Astro">
+  <img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white" alt="Firebase">
+  <img src="https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white" alt="Cloudflare Workers">
+  <img src="https://img.shields.io/badge/Postgres-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="Postgres">
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini">
+  <img src="https://img.shields.io/badge/ESP8266-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP8266">
+  <img src="https://img.shields.io/badge/PlatformIO-F5822A?style=flat-square&logo=platformio&logoColor=white" alt="PlatformIO">
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+</p>
+
+## GitHub activity
+
+<p>
+  <img height="170" src="https://github-readme-stats.shion.dev/api?username=nikilan013-ship-it&show_icons=true&bg_color=0e4d34&title_color=ffc42e&text_color=ffffff&icon_color=ff8a4c&hide_border=true&border_radius=12" alt="GitHub stats">
+  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=nikilan013-ship-it&layout=compact&bg_color=0e4d34&title_color=ffc42e&text_color=ffffff&icon_color=ff8a4c&hide_border=true&border_radius=12" alt="Most used languages">
+</p>
