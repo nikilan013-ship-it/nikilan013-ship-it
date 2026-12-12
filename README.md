@@ -61,9 +61,8 @@ I'm looking for jobs, paid projects and collaborations. I can help with:
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
 </p>
 
-## GitHub activity
+## Languages in my projects
 
 <p>
-  <img height="170" src="https://github-readme-stats.shion.dev/api?username=nikilan013-ship-it&show_icons=true&bg_color=0e4d34&title_color=ffc42e&text_color=ffffff&icon_color=ff8a4c&hide_border=true&border_radius=12" alt="GitHub stats">
-  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=nikilan013-ship-it&layout=compact&bg_color=0e4d34&title_color=ffc42e&text_color=ffffff&icon_color=ff8a4c&hide_border=true&border_radius=12" alt="Most used languages">
+  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=nikilan013-ship-it&layout=compact&disable_animations=true&bg_color=0e4d34&title_color=ffc42e&text_color=ffffff&icon_color=ff8a4c&hide_border=true&border_radius=12" alt="Most used languages">
 </p>
