@@ -6,7 +6,7 @@
   <a href="https://buymeacoffee.com/nikilan"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-e7ede5?style=for-the-badge&logo=buymeacoffee&logoColor=17211a" alt="Buy me a coffee"></a>
 </p>
 
-I'm a developer from India. I build mobile apps, websites, AI assistants and sensor hardware. Right now I'm working on **KADAI AI** and learning how AI can help online shops.
+I'm a developer from India. I build mobile apps, websites, AI assistants and sensor hardware. Right now I'm working on **[Kadai AI](https://github.com/nikilan013-ship-it/kadai-ai)** and learning how AI can help online shops.
 
 ## Open for work
 
@@ -24,20 +24,27 @@ I'm looking for jobs, paid projects and collaborations. I can help with:
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/nikilan013-ship-it/smart-agro"><img src="assets/smart-agro.png" alt="Close photo of tulsi leaves with the app result: possibly spider mites or thrips, 75% confidence"></a>
       <p><b><a href="https://github.com/nikilan013-ship-it/smart-agro">Smart Agro</a></b><br>Watches a tulsi plant, answers questions about it by voice or chat, and controls its water pump.</p>
       <p><sub>Flutter, Firebase, Gemini, ESP8266</sub></p>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://valuecompanies.in"><img src="assets/value-companies.png" alt="Service cards from the Value Companies website"></a>
       <p><b><a href="https://valuecompanies.in">Value Companies</a></b><br>A live business website for packaging, tax, retail and digital services, with customer accounts.</p>
       <p><sub>Astro, Cloudflare Workers, Postgres</sub></p>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/nikilan013-ship-it/cloudpool"><img src="assets/cloudpool.png" alt="CloudPool commands"></a>
       <p><b><a href="https://github.com/nikilan013-ship-it/cloudpool">CloudPool</a></b><br>Joins the cloud storage accounts you own into one drive and measures the real free space.</p>
       <p><sub>Python, rclone</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/nikilan013-ship-it/kadai-ai"><img src="assets/kadai-ai.png" alt="Kadai AI home screen on a new install"></a>
+      <p><b><a href="https://github.com/nikilan013-ship-it/kadai-ai">Kadai AI</a></b><br>One Windows app for small Indian sellers on Flipkart, Amazon.in, Meesho and Shopify. Now in beta.</p>
+      <p><sub>React, TypeScript, Node.js, Electron</sub></p>
     </td>
   </tr>
 </table>
