@@ -6,7 +6,7 @@
   <a href="https://buymeacoffee.com/nikilan"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-ffc42e?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee"></a>
 </p>
 
-I'm a young developer from India. I build mobile apps, websites, AI assistants and sensor hardware. Right now I'm working on **KADAI AI** and learning how AI can help online shops.
+I'm a developer from India. I build mobile apps, websites, AI assistants and sensor hardware. Right now I'm working on **KADAI AI** and learning how AI can help online shops.
 
 ## Open for work
 
@@ -14,7 +14,7 @@ I'm looking for jobs, paid projects and collaborations. I can help with:
 
 - **Websites** with accounts, forms and a database
 - **Mobile apps** with charts, camera and voice
-- **AI assistants** that answer from your own data, in Tamil or English
+- **AI assistants** that answer from your own data, by voice or chat
 - **Automation** for files, backups and repeated work
 - **Sensor hardware** that reads the real world and controls small devices
 
@@ -26,7 +26,7 @@ I'm looking for jobs, paid projects and collaborations. I can help with:
   <tr>
     <td width="33%" valign="top">
       <a href="https://github.com/nikilan013-ship-it/smart-agro"><img src="assets/smart-agro.png" alt="Smart Agro app screens"></a>
-      <p><b><a href="https://github.com/nikilan013-ship-it/smart-agro">Smart Agro</a></b><br>Watches a tulsi plant, answers questions about it in Tamil or English, and controls its water pump.</p>
+      <p><b><a href="https://github.com/nikilan013-ship-it/smart-agro">Smart Agro</a></b><br>Watches a tulsi plant, answers questions about it by voice or chat, and controls its water pump.</p>
       <p><sub>Flutter, Firebase, Gemini, ESP8266</sub></p>
     </td>
     <td width="33%" valign="top">
