@@ -1,9 +1,9 @@
 <a href="https://nikilan013-ship-it.github.io/"><img src="assets/banner.png" width="100%" alt="Nikilan. I build the app, the website and the hardware behind it. Open for work."></a>
 
 <p align="center">
-  <a href="https://nikilan013-ship-it.github.io/"><img src="https://img.shields.io/badge/See%20my%20portfolio-0e4d34?style=for-the-badge" alt="See my portfolio"></a>
-  <a href="https://github.com/nikilan013-ship-it/nikilan013-ship-it/issues/new?template=work-with-me.yml"><img src="https://img.shields.io/badge/Work%20with%20me-d92f2f?style=for-the-badge" alt="Work with me"></a>
-  <a href="https://buymeacoffee.com/nikilan"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-ffc42e?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee"></a>
+  <a href="https://nikilan013-ship-it.github.io/"><img src="https://img.shields.io/badge/See%20my%20portfolio-e7ede5?style=for-the-badge" alt="See my portfolio"></a>
+  <a href="https://github.com/nikilan013-ship-it/nikilan013-ship-it/issues/new?template=work-with-me.yml"><img src="https://img.shields.io/badge/Work%20with%20me-145c3c?style=for-the-badge" alt="Work with me"></a>
+  <a href="https://buymeacoffee.com/nikilan"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-e7ede5?style=for-the-badge&logo=buymeacoffee&logoColor=17211a" alt="Buy me a coffee"></a>
 </p>
 
 I'm a developer from India. I build mobile apps, websites, AI assistants and sensor hardware. Right now I'm working on **KADAI AI** and learning how AI can help online shops.
@@ -64,5 +64,5 @@ I'm looking for jobs, paid projects and collaborations. I can help with:
 ## Languages in my projects
 
 <p>
-  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=nikilan013-ship-it&layout=compact&disable_animations=true&bg_color=0e4d34&title_color=ffc42e&text_color=ffffff&icon_color=ff8a4c&hide_border=true&border_radius=12" alt="Most used languages">
+  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=nikilan013-ship-it&layout=compact&disable_animations=true&bg_color=f3f6f1&title_color=17211a&text_color=4b574e&icon_color=145c3c&hide_border=true&border_radius=12" alt="Most used languages">
 </p>
