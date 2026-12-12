@@ -25,12 +25,12 @@ I'm looking for jobs, paid projects and collaborations. I can help with:
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://github.com/nikilan013-ship-it/smart-agro"><img src="assets/smart-agro.png" alt="Smart Agro app screens"></a>
+      <a href="https://github.com/nikilan013-ship-it/smart-agro"><img src="assets/smart-agro.png" alt="Close photo of tulsi leaves with the app result: possibly spider mites or thrips, 75% confidence"></a>
       <p><b><a href="https://github.com/nikilan013-ship-it/smart-agro">Smart Agro</a></b><br>Watches a tulsi plant, answers questions about it by voice or chat, and controls its water pump.</p>
       <p><sub>Flutter, Firebase, Gemini, ESP8266</sub></p>
     </td>
     <td width="33%" valign="top">
-      <a href="https://valuecompanies.in"><img src="assets/value-companies.png" alt="Value Companies website"></a>
+      <a href="https://valuecompanies.in"><img src="assets/value-companies.png" alt="Service cards from the Value Companies website"></a>
       <p><b><a href="https://valuecompanies.in">Value Companies</a></b><br>A live business website for packaging, tax, retail and digital services, with customer accounts.</p>
       <p><sub>Astro, Cloudflare Workers, Postgres</sub></p>
     </td>
