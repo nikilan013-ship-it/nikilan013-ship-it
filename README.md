@@ -56,6 +56,28 @@ I'm looking for jobs, paid projects and collaborations. I can help with:
   </tr>
 </table>
 
+## Certificates
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="certificates/ai-solutions-builder.pdf"><img src="assets/cert-ai-solutions-builder.png" alt="Be10x certificate: AI Solutions Builder, awarded to Nikilan"></a>
+      <p><b><a href="certificates/ai-solutions-builder.pdf">AI Solutions Builder</a></b><br>Be10x, 3 December 2026</p>
+      <p><sub><a href="https://app.aicareeraccelerator.in/certificate/_Qie0W8u9Gg7geQ">Verify</a></sub></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="certificates/ai-content-creator.pdf"><img src="assets/cert-ai-content-creator.png" alt="Be10x certificate: AI Content Creator, awarded to Nikilan"></a>
+      <p><b><a href="certificates/ai-content-creator.pdf">AI Content Creator</a></b><br>Be10x, 5 December 2026</p>
+      <p><sub><a href="https://app.aicareeraccelerator.in/certificate/Jzfh2P-nMmesBTE">Verify</a></sub></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="certificates/ai-tools-claude-workshop.pdf"><img src="assets/cert-ai-tools-claude-workshop.png" alt="Be10x certificate: AI Tools and Claude Workshop, awarded to Nikilan"></a>
+      <p><b><a href="certificates/ai-tools-claude-workshop.pdf">AI Tools and Claude Workshop</a></b><br>Be10x, 2 November 2026</p>
+      <p><sub>PDF certificate</sub></p>
+    </td>
+  </tr>
+</table>
+
 ## Tools I use
 
 <p>
