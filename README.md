@@ -47,6 +47,13 @@ I'm looking for jobs, paid projects and collaborations. I can help with:
       <p><sub>React, TypeScript, Node.js, Electron</sub></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/nikilan013-ship-it/sitexray"><img src="assets/sitexray.png" alt="A SiteXray report listing a website's tech stack"></a>
+      <p><b><a href="https://github.com/nikilan013-ship-it/sitexray">SiteXray</a></b><br>Paste a website and see how it is built: tech stack, public code and a plain-English report.</p>
+      <p><sub>Python</sub></p>
+    </td>
+  </tr>
 </table>
 
 ## Tools I use
